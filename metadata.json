@@ -1,0 +1,6 @@
+{
+  "name": "Prof. Dr. Kamarul Imran Musa Portfolio",
+  "description": "Interactive academic achievements portfolio, research dashboard, and AI collaboration alignment evaluator for Prof. dr. Kamarul Imran Musa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
